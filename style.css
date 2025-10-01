@@ -1,0 +1,55 @@
+*{
+	margin: 0px;
+	padding:0px;
+	box-sizing: border-box;
+}
+
+.container{
+	width: 850px;
+	border: 2px solid black;
+	background: aqua;
+	padding: 40px;
+	margin: 30px auto;
+}
+
+.sub-container{
+	background: #4956c9;
+	display: grid;
+	grid-template-columns: 1fr 1fr;	
+	color: white;
+}
+
+.text-area{
+	padding: 35px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.form-area{
+	padding: 35px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.form-area input:not([type = "checkbox"]){
+	height: 30px;
+	padding: 5px;
+}
+
+button[type="submit"], .text-area button{
+	height: 40px;
+	width: auto;
+	padding: 5px 15px;
+}
+
+.form-group {
+	display: flex;
+	gap: 15px;
+}
+
+.form-element {
+	display: flex;
+	flex-direction: column;
+}
